@@ -1,2 +1,5 @@
-# tarix-javoblar-varaqasi
-Tarix Rasch Test boti uchun javoblar varaqasi (Telegram Mini App)
+# Javoblar varaqasi
+
+@TarixRaschTestBot uchun Telegram Mini App. Varaqa faqat savollar tuzilmasini oladi — kalit va o'quvchilar ma'lumoti bu yerda yo'q.
+
+Sodiqov Shohjahon · @TarixMilliyCertificate
